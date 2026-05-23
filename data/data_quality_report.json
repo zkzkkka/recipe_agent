@@ -1,0 +1,792 @@
+{
+  "source": "E:\\agent\\recipe_langchain_agent\\data\\recipe_sample_1000_enhanced.json",
+  "total": 993,
+  "field_distribution": {
+    "dish_type": {
+      "菜品": 325,
+      "甜品": 233,
+      "主食": 181,
+      "汤粥": 115,
+      "其他": 111,
+      "饮品": 23,
+      "调料/配菜": 5
+    },
+    "meal_tags": {
+      "晚餐": 726,
+      "午餐": 663,
+      "早餐": 121
+    },
+    "diet_goal_tags": {
+      "高蛋白": 717,
+      "多蔬菜": 359,
+      "减脂": 264,
+      "清淡饮食": 251
+    },
+    "nutrition_tags": {
+      "主食": 660,
+      "含肉": 449,
+      "蔬菜": 359,
+      "蛋奶": 319,
+      "高糖": 263,
+      "汤粥": 189,
+      "海鲜": 179,
+      "油炸": 34
+    },
+    "audience_tags": {
+      "新手": 183,
+      "儿童": 75,
+      "减脂人群": 48
+    },
+    "quality_flags": {
+      "dessert": 127,
+      "weak_recipe_detail": 37,
+      "drink": 23,
+      "too_simple_for_recipe": 6,
+      "side_or_sauce": 6
+    }
+  },
+  "summary": {
+    "low_health_count": 301,
+    "no_meal_tags_count": 221,
+    "no_diet_goal_tags_count": 147,
+    "quality_flagged_count": 185
+  },
+  "examples": {
+    "low_health": [
+      {
+        "id": 1,
+        "dish": "拔丝地瓜",
+        "name": "从来没失败过的拔丝地瓜（看不到地瓜块儿的拔丝地瓜）",
+        "category": "蔬菜素食",
+        "dish_type": "甜品",
+        "quality_flags": [
+          "dessert"
+        ],
+        "health_score": 0,
+        "meal_tags": [
+          "晚餐"
+        ],
+        "ingredients_count": 4,
+        "steps_count": 12
+      },
+      {
+        "id": 2,
+        "dish": "雪糕",
+        "name": "白葡萄酒渍桑葚雪糕（无糖添加）",
+        "category": "烘焙甜品",
+        "dish_type": "甜品",
+        "quality_flags": [
+          "dessert"
+        ],
+        "health_score": 13,
+        "meal_tags": [],
+        "ingredients_count": 6,
+        "steps_count": 10
+      },
+      {
+        "id": 8,
+        "dish": "糖三角",
+        "name": "糖三角",
+        "category": "家常料理",
+        "dish_type": "其他",
+        "quality_flags": [],
+        "health_score": 30,
+        "meal_tags": [
+          "午餐",
+          "晚餐"
+        ],
+        "ingredients_count": 5,
+        "steps_count": 5
+      },
+      {
+        "id": 9,
+        "dish": "阿胶糕",
+        "name": "阿胶糕",
+        "category": "家常料理",
+        "dish_type": "其他",
+        "quality_flags": [],
+        "health_score": 30,
+        "meal_tags": [
+          "午餐",
+          "晚餐"
+        ],
+        "ingredients_count": 7,
+        "steps_count": 8
+      },
+      {
+        "id": 16,
+        "dish": "空气炸锅",
+        "name": "吐司披萨（空气炸锅版）",
+        "category": "烘焙甜品",
+        "dish_type": "甜品",
+        "quality_flags": [],
+        "health_score": 25,
+        "meal_tags": [
+          "早餐"
+        ],
+        "ingredients_count": 8,
+        "steps_count": 10
+      },
+      {
+        "id": 17,
+        "dish": "豆渣蛋糕",
+        "name": "写给妈妈的6寸豆渣蛋糕配方",
+        "category": "烘焙甜品",
+        "dish_type": "甜品",
+        "quality_flags": [
+          "dessert"
+        ],
+        "health_score": 33,
+        "meal_tags": [],
+        "ingredients_count": 9,
+        "steps_count": 6
+      },
+      {
+        "id": 22,
+        "dish": "破壁机",
+        "name": "『小政暗黑实验室』破壁机新玩法-果汁功能做营养糊",
+        "category": "家常料理",
+        "dish_type": "饮品",
+        "quality_flags": [
+          "drink"
+        ],
+        "health_score": 35,
+        "meal_tags": [
+          "早餐",
+          "晚餐"
+        ],
+        "ingredients_count": 4,
+        "steps_count": 3
+      },
+      {
+        "id": 31,
+        "dish": "青梅酒",
+        "name": "青梅酒",
+        "category": "家常料理",
+        "dish_type": "饮品",
+        "quality_flags": [
+          "drink"
+        ],
+        "health_score": 5,
+        "meal_tags": [],
+        "ingredients_count": 3,
+        "steps_count": 11
+      },
+      {
+        "id": 35,
+        "dish": "爆浆蛋糕",
+        "name": "咸蛋黄芋泥肉松爆浆蛋糕",
+        "category": "烘焙甜品",
+        "dish_type": "甜品",
+        "quality_flags": [
+          "dessert"
+        ],
+        "health_score": 31,
+        "meal_tags": [],
+        "ingredients_count": 1,
+        "steps_count": 12
+      },
+      {
+        "id": 41,
+        "dish": "杨枝甘露",
+        "name": "杨枝甘露慕斯蛋糕",
+        "category": "烘焙甜品",
+        "dish_type": "甜品",
+        "quality_flags": [
+          "dessert"
+        ],
+        "health_score": 21,
+        "meal_tags": [],
+        "ingredients_count": 11,
+        "steps_count": 6
+      }
+    ],
+    "no_meal_tags": [
+      {
+        "id": 2,
+        "dish": "雪糕",
+        "name": "白葡萄酒渍桑葚雪糕（无糖添加）",
+        "category": "烘焙甜品",
+        "dish_type": "甜品",
+        "quality_flags": [
+          "dessert"
+        ],
+        "health_score": 13,
+        "meal_tags": [],
+        "ingredients_count": 6,
+        "steps_count": 10
+      },
+      {
+        "id": 6,
+        "dish": "番茄泥肠",
+        "name": "番茄泥肠（少油，煎版）",
+        "category": "蔬菜素食",
+        "dish_type": "菜品",
+        "quality_flags": [],
+        "health_score": 72,
+        "meal_tags": [],
+        "ingredients_count": 2,
+        "steps_count": 4
+      },
+      {
+        "id": 14,
+        "dish": "希腊酸奶",
+        "name": "最简单去乳清法希腊酸奶",
+        "category": "家常料理",
+        "dish_type": "其他",
+        "quality_flags": [],
+        "health_score": 58,
+        "meal_tags": [],
+        "ingredients_count": 1,
+        "steps_count": 11
+      },
+      {
+        "id": 17,
+        "dish": "豆渣蛋糕",
+        "name": "写给妈妈的6寸豆渣蛋糕配方",
+        "category": "烘焙甜品",
+        "dish_type": "甜品",
+        "quality_flags": [
+          "dessert"
+        ],
+        "health_score": 33,
+        "meal_tags": [],
+        "ingredients_count": 9,
+        "steps_count": 6
+      },
+      {
+        "id": 28,
+        "dish": "炒山药",
+        "name": "清炒山药莴笋胡萝卜",
+        "category": "蔬菜素食",
+        "dish_type": "菜品",
+        "quality_flags": [],
+        "health_score": 62,
+        "meal_tags": [],
+        "ingredients_count": 2,
+        "steps_count": 2
+      },
+      {
+        "id": 31,
+        "dish": "青梅酒",
+        "name": "青梅酒",
+        "category": "家常料理",
+        "dish_type": "饮品",
+        "quality_flags": [
+          "drink"
+        ],
+        "health_score": 5,
+        "meal_tags": [],
+        "ingredients_count": 3,
+        "steps_count": 11
+      },
+      {
+        "id": 35,
+        "dish": "爆浆蛋糕",
+        "name": "咸蛋黄芋泥肉松爆浆蛋糕",
+        "category": "烘焙甜品",
+        "dish_type": "甜品",
+        "quality_flags": [
+          "dessert"
+        ],
+        "health_score": 31,
+        "meal_tags": [],
+        "ingredients_count": 1,
+        "steps_count": 12
+      },
+      {
+        "id": 41,
+        "dish": "杨枝甘露",
+        "name": "杨枝甘露慕斯蛋糕",
+        "category": "烘焙甜品",
+        "dish_type": "甜品",
+        "quality_flags": [
+          "dessert"
+        ],
+        "health_score": 21,
+        "meal_tags": [],
+        "ingredients_count": 11,
+        "steps_count": 6
+      },
+      {
+        "id": 42,
+        "dish": "冻芝士蛋糕",
+        "name": "樱花冻芝士蛋糕",
+        "category": "烘焙甜品",
+        "dish_type": "甜品",
+        "quality_flags": [
+          "dessert"
+        ],
+        "health_score": 13,
+        "meal_tags": [],
+        "ingredients_count": 15,
+        "steps_count": 11
+      },
+      {
+        "id": 44,
+        "dish": "红烧鲳鱼",
+        "name": "红烧鲳鱼",
+        "category": "海鲜水产",
+        "dish_type": "菜品",
+        "quality_flags": [
+          "too_simple_for_recipe",
+          "weak_recipe_detail"
+        ],
+        "health_score": 58,
+        "meal_tags": [],
+        "ingredients_count": 1,
+        "steps_count": 1
+      }
+    ],
+    "no_diet_goal_tags": [
+      {
+        "id": 1,
+        "dish": "拔丝地瓜",
+        "name": "从来没失败过的拔丝地瓜（看不到地瓜块儿的拔丝地瓜）",
+        "category": "蔬菜素食",
+        "dish_type": "甜品",
+        "quality_flags": [
+          "dessert"
+        ],
+        "health_score": 0,
+        "meal_tags": [
+          "晚餐"
+        ],
+        "ingredients_count": 4,
+        "steps_count": 12
+      },
+      {
+        "id": 8,
+        "dish": "糖三角",
+        "name": "糖三角",
+        "category": "家常料理",
+        "dish_type": "其他",
+        "quality_flags": [],
+        "health_score": 30,
+        "meal_tags": [
+          "午餐",
+          "晚餐"
+        ],
+        "ingredients_count": 5,
+        "steps_count": 5
+      },
+      {
+        "id": 9,
+        "dish": "阿胶糕",
+        "name": "阿胶糕",
+        "category": "家常料理",
+        "dish_type": "其他",
+        "quality_flags": [],
+        "health_score": 30,
+        "meal_tags": [
+          "午餐",
+          "晚餐"
+        ],
+        "ingredients_count": 7,
+        "steps_count": 8
+      },
+      {
+        "id": 22,
+        "dish": "破壁机",
+        "name": "『小政暗黑实验室』破壁机新玩法-果汁功能做营养糊",
+        "category": "家常料理",
+        "dish_type": "饮品",
+        "quality_flags": [
+          "drink"
+        ],
+        "health_score": 35,
+        "meal_tags": [
+          "早餐",
+          "晚餐"
+        ],
+        "ingredients_count": 4,
+        "steps_count": 3
+      },
+      {
+        "id": 31,
+        "dish": "青梅酒",
+        "name": "青梅酒",
+        "category": "家常料理",
+        "dish_type": "饮品",
+        "quality_flags": [
+          "drink"
+        ],
+        "health_score": 5,
+        "meal_tags": [],
+        "ingredients_count": 3,
+        "steps_count": 11
+      },
+      {
+        "id": 50,
+        "dish": "宝宝辅食",
+        "name": "6个月宝宝辅食西蓝花米糊",
+        "category": "家常料理",
+        "dish_type": "饮品",
+        "quality_flags": [
+          "drink"
+        ],
+        "health_score": 25,
+        "meal_tags": [
+          "早餐"
+        ],
+        "ingredients_count": 2,
+        "steps_count": 5
+      },
+      {
+        "id": 52,
+        "dish": "翻糖人偶",
+        "name": "戴草帽的小姑娘……翻糖人偶做法",
+        "category": "家常料理",
+        "dish_type": "其他",
+        "quality_flags": [],
+        "health_score": 50,
+        "meal_tags": [],
+        "ingredients_count": 1,
+        "steps_count": 12
+      },
+      {
+        "id": 55,
+        "dish": "香果",
+        "name": "西瓜百香果汁",
+        "category": "家常料理",
+        "dish_type": "饮品",
+        "quality_flags": [
+          "drink"
+        ],
+        "health_score": 25,
+        "meal_tags": [],
+        "ingredients_count": 2,
+        "steps_count": 2
+      },
+      {
+        "id": 62,
+        "dish": "果酒",
+        "name": "果酒",
+        "category": "家常料理",
+        "dish_type": "其他",
+        "quality_flags": [],
+        "health_score": 30,
+        "meal_tags": [
+          "午餐",
+          "晚餐"
+        ],
+        "ingredients_count": 9,
+        "steps_count": 12
+      },
+      {
+        "id": 81,
+        "dish": "水晶月饼",
+        "name": "水晶月饼[蒸锅成形版]",
+        "category": "家常料理",
+        "dish_type": "甜品",
+        "quality_flags": [
+          "dessert"
+        ],
+        "health_score": 23,
+        "meal_tags": [],
+        "ingredients_count": 6,
+        "steps_count": 11
+      }
+    ],
+    "weak_recipe_detail": [
+      {
+        "id": 11,
+        "dish": "五花肉炖土豆",
+        "name": "五花肉炖土豆",
+        "category": "肉类家常菜",
+        "dish_type": "汤粥",
+        "quality_flags": [
+          "weak_recipe_detail"
+        ],
+        "health_score": 64,
+        "meal_tags": [
+          "晚餐"
+        ],
+        "ingredients_count": 9,
+        "steps_count": 1
+      },
+      {
+        "id": 25,
+        "dish": "咸蛋白",
+        "name": "宵夜下酒菜 咸蛋白炒牛油果配辣椒粉",
+        "category": "肉类家常菜",
+        "dish_type": "主食",
+        "quality_flags": [
+          "weak_recipe_detail"
+        ],
+        "health_score": 58,
+        "meal_tags": [
+          "晚餐"
+        ],
+        "ingredients_count": 3,
+        "steps_count": 1
+      },
+      {
+        "id": 44,
+        "dish": "红烧鲳鱼",
+        "name": "红烧鲳鱼",
+        "category": "海鲜水产",
+        "dish_type": "菜品",
+        "quality_flags": [
+          "too_simple_for_recipe",
+          "weak_recipe_detail"
+        ],
+        "health_score": 58,
+        "meal_tags": [],
+        "ingredients_count": 1,
+        "steps_count": 1
+      },
+      {
+        "id": 54,
+        "dish": "Лаваши 夹心饼",
+        "name": "Лаваши 夹心饼",
+        "category": "海鲜水产",
+        "dish_type": "主食",
+        "quality_flags": [
+          "weak_recipe_detail"
+        ],
+        "health_score": 70,
+        "meal_tags": [],
+        "ingredients_count": 3,
+        "steps_count": 1
+      },
+      {
+        "id": 75,
+        "dish": "【生酮ketogenic】炸芝士！FRYING CHEESE!",
+        "name": "【生酮ketogenic】炸芝士！FRYING CHEESE!",
+        "category": "烘焙甜品",
+        "dish_type": "甜品",
+        "quality_flags": [
+          "too_simple_for_recipe",
+          "weak_recipe_detail"
+        ],
+        "health_score": 13,
+        "meal_tags": [],
+        "ingredients_count": 1,
+        "steps_count": 1
+      },
+      {
+        "id": 124,
+        "dish": "猪肉炖粉条",
+        "name": "猪肉炖粉条冻豆腐白菜",
+        "category": "肉类家常菜",
+        "dish_type": "汤粥",
+        "quality_flags": [
+          "weak_recipe_detail"
+        ],
+        "health_score": 64,
+        "meal_tags": [
+          "晚餐"
+        ],
+        "ingredients_count": 10,
+        "steps_count": 1
+      },
+      {
+        "id": 125,
+        "dish": "韭黄炒鸡蛋",
+        "name": "韭黄炒鸡蛋",
+        "category": "肉类家常菜",
+        "dish_type": "菜品",
+        "quality_flags": [
+          "weak_recipe_detail"
+        ],
+        "health_score": 68,
+        "meal_tags": [
+          "晚餐"
+        ],
+        "ingredients_count": 4,
+        "steps_count": 1
+      },
+      {
+        "id": 136,
+        "dish": "冰糖山楂",
+        "name": "冰糖山楂",
+        "category": "家常料理",
+        "dish_type": "其他",
+        "quality_flags": [
+          "weak_recipe_detail"
+        ],
+        "health_score": 30,
+        "meal_tags": [],
+        "ingredients_count": 4,
+        "steps_count": 1
+      },
+      {
+        "id": 153,
+        "dish": "低卡的意外收获(半加工)",
+        "name": "低卡的意外收获(半加工)",
+        "category": "家常料理",
+        "dish_type": "其他",
+        "quality_flags": [
+          "too_simple_for_recipe",
+          "weak_recipe_detail"
+        ],
+        "health_score": 50,
+        "meal_tags": [],
+        "ingredients_count": 1,
+        "steps_count": 1
+      },
+      {
+        "id": 194,
+        "dish": "酸菜炒大肠",
+        "name": "酸菜炒大肠",
+        "category": "蔬菜素食",
+        "dish_type": "其他",
+        "quality_flags": [
+          "weak_recipe_detail"
+        ],
+        "health_score": 50,
+        "meal_tags": [],
+        "ingredients_count": 10,
+        "steps_count": 1
+      }
+    ],
+    "dessert_or_drink": [
+      {
+        "id": 1,
+        "dish": "拔丝地瓜",
+        "name": "从来没失败过的拔丝地瓜（看不到地瓜块儿的拔丝地瓜）",
+        "category": "蔬菜素食",
+        "dish_type": "甜品",
+        "quality_flags": [
+          "dessert"
+        ],
+        "health_score": 0,
+        "meal_tags": [
+          "晚餐"
+        ],
+        "ingredients_count": 4,
+        "steps_count": 12
+      },
+      {
+        "id": 2,
+        "dish": "雪糕",
+        "name": "白葡萄酒渍桑葚雪糕（无糖添加）",
+        "category": "烘焙甜品",
+        "dish_type": "甜品",
+        "quality_flags": [
+          "dessert"
+        ],
+        "health_score": 13,
+        "meal_tags": [],
+        "ingredients_count": 6,
+        "steps_count": 10
+      },
+      {
+        "id": 16,
+        "dish": "空气炸锅",
+        "name": "吐司披萨（空气炸锅版）",
+        "category": "烘焙甜品",
+        "dish_type": "甜品",
+        "quality_flags": [],
+        "health_score": 25,
+        "meal_tags": [
+          "早餐"
+        ],
+        "ingredients_count": 8,
+        "steps_count": 10
+      },
+      {
+        "id": 17,
+        "dish": "豆渣蛋糕",
+        "name": "写给妈妈的6寸豆渣蛋糕配方",
+        "category": "烘焙甜品",
+        "dish_type": "甜品",
+        "quality_flags": [
+          "dessert"
+        ],
+        "health_score": 33,
+        "meal_tags": [],
+        "ingredients_count": 9,
+        "steps_count": 6
+      },
+      {
+        "id": 22,
+        "dish": "破壁机",
+        "name": "『小政暗黑实验室』破壁机新玩法-果汁功能做营养糊",
+        "category": "家常料理",
+        "dish_type": "饮品",
+        "quality_flags": [
+          "drink"
+        ],
+        "health_score": 35,
+        "meal_tags": [
+          "早餐",
+          "晚餐"
+        ],
+        "ingredients_count": 4,
+        "steps_count": 3
+      },
+      {
+        "id": 31,
+        "dish": "青梅酒",
+        "name": "青梅酒",
+        "category": "家常料理",
+        "dish_type": "饮品",
+        "quality_flags": [
+          "drink"
+        ],
+        "health_score": 5,
+        "meal_tags": [],
+        "ingredients_count": 3,
+        "steps_count": 11
+      },
+      {
+        "id": 33,
+        "dish": "三明治",
+        "name": "三明治",
+        "category": "烘焙甜品",
+        "dish_type": "甜品",
+        "quality_flags": [],
+        "health_score": 45,
+        "meal_tags": [
+          "早餐"
+        ],
+        "ingredients_count": 7,
+        "steps_count": 12
+      },
+      {
+        "id": 35,
+        "dish": "爆浆蛋糕",
+        "name": "咸蛋黄芋泥肉松爆浆蛋糕",
+        "category": "烘焙甜品",
+        "dish_type": "甜品",
+        "quality_flags": [
+          "dessert"
+        ],
+        "health_score": 31,
+        "meal_tags": [],
+        "ingredients_count": 1,
+        "steps_count": 12
+      },
+      {
+        "id": 40,
+        "dish": "火腿三明治",
+        "name": "快手五分钟早餐肉松火腿三明治——脆脆哒香香哒",
+        "category": "烘焙甜品",
+        "dish_type": "甜品",
+        "quality_flags": [],
+        "health_score": 45,
+        "meal_tags": [
+          "早餐"
+        ],
+        "ingredients_count": 6,
+        "steps_count": 5
+      },
+      {
+        "id": 41,
+        "dish": "杨枝甘露",
+        "name": "杨枝甘露慕斯蛋糕",
+        "category": "烘焙甜品",
+        "dish_type": "甜品",
+        "quality_flags": [
+          "dessert"
+        ],
+        "health_score": 21,
+        "meal_tags": [],
+        "ingredients_count": 11,
+        "steps_count": 6
+      }
+    ]
+  }
+}

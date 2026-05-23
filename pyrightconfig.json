@@ -1,0 +1,6 @@
+{
+  "include": ["recipe_agent"],
+  "extraPaths": ["."],
+  "venvPath": "E:/agent",
+  "venv": ".venv314"
+}
